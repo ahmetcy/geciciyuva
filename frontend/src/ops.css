@@ -1,0 +1,113 @@
+.carrier-welcome{background:#e7f0ef}
+.carrier-welcome .eyebrow{color:#4d7e7a}
+.carrier-art{position:absolute;right:0;top:0;width:43%;height:100%;overflow:hidden;background:linear-gradient(140deg,#e8f1ef,#cfe2dd)}
+.carrier-sun{position:absolute;top:26px;right:70px;width:45px;height:45px;border-radius:50%;background:#f0d6a4}
+.carrier-road{position:absolute;right:-8px;bottom:-66px;width:370px;height:115px;border-radius:50%;background:#b8d0c9;transform:rotate(-9deg)}
+.carrier-van{position:absolute;right:69px;bottom:42px;width:143px;height:58px;border-radius:13px 18px 7px 7px;background:#fff;box-shadow:0 8px 16px #39595022}
+.carrier-van:before{position:absolute;right:-23px;bottom:0;width:42px;height:42px;border-radius:0 15px 7px 0;background:#e9f3ed;content:'';clip-path:polygon(0 0,56% 0,100% 62%,100% 100%,0 100%)}
+.carrier-van b{position:absolute;right:0;top:8px;width:28px;height:20px;border-radius:0 10px 2px 2px;background:#a9c8bc;clip-path:polygon(0 0,55% 0,100% 100%,0 100%)}
+.carrier-van i{position:absolute;z-index:1;bottom:-7px;width:19px;height:19px;border:4px solid #e6ece7;border-radius:50%;background:#53645b}
+.carrier-van i:nth-of-type(1){left:20px}.carrier-van i:nth-of-type(2){right:10px}
+.carrier-van span{position:absolute;left:13px;top:18px;color:#6b9a88;font-size:7px;font-weight:800;letter-spacing:.5px}
+.ops-list{overflow:hidden;border:1px solid #e8ede9;border-radius:12px;background:#fff}
+.ops-row{display:flex;align-items:center;gap:13px;padding:12px 15px;border-bottom:1px solid #eff2ef}
+.ops-row:last-child{border:0}
+.ops-date{width:39px;height:42px;flex:0 0 39px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:8px;background:#edf4ef;color:#39755d}
+.ops-date b{font:700 14px Manrope,sans-serif}.ops-date small{margin-top:1px;font-size:8px}
+.ops-row-main{min-width:0;flex:1}.ops-row-main b,.ops-row-main small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ops-row-main b{color:#46564c;font-size:10px}.ops-row-main small{margin-top:5px;color:#969f99;font-size:8px}
+.ops-status{white-space:nowrap;color:#718078;font-size:9px}
+.ops-filter-row{display:flex;gap:5px;margin-bottom:13px;padding-bottom:9px;border-bottom:1px solid #e9eeea}
+.ops-filter-row button{padding:7px 10px;border:0;border-radius:7px;background:transparent;color:#7e8b82;font-size:9px}
+.ops-filter-row button.active{background:#eaf3ed;color:#36745d;font-weight:700}
+.ops-filter-row button b{margin-left:4px;font-size:8px}
+.carrier-job-list{display:grid;gap:10px}
+.carrier-job{display:grid;grid-template-columns:143px minmax(0,1fr) 130px;align-items:center;gap:14px;padding:15px;border:1px solid #e8ede9;border-radius:11px;background:#fff}
+.carrier-job-date{display:flex;align-items:center;gap:7px;color:#6c7b71;font-size:9px}.carrier-job-date span{color:#4c856c;font-size:15px}.carrier-job-date b{font-size:9px}
+.carrier-job-details h3{margin:0;color:#435248;font-size:10px}.carrier-job-details p{margin:5px 0;color:#869188;font-size:8px}.carrier-job-details>span{color:#9aa49c;font-size:8px}.carrier-job-details>span b{color:#56665b}
+.carrier-job-actions{display:grid;justify-items:end;gap:8px}.carrier-job-actions .button{min-height:30px;padding:0 9px;font-size:8px}
+.job-status{display:inline-flex;align-items:center;gap:5px;padding:5px 7px;border-radius:20px;background:#eef5ef;color:#528063;font-size:8px;white-space:nowrap}
+.job-status i{width:5px;height:5px;border-radius:50%;background:#74a984}
+.job-status.draft{background:#fbf3e8;color:#a27d4f}.job-status.draft i{background:#d2a267}
+.job-status.pending,.job-status.waiting{background:#f5f1e8;color:#988251}.job-status.pending i,.job-status.waiting i{background:#c2a65d}
+.job-status.planned,.job-status.active{background:#edf3f8;color:#5d7895}.job-status.planned i,.job-status.active i{background:#7d9bb9}
+.capacity-layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;align-items:start;gap:15px}
+.capacity-calendar,.capacity-edit{padding:18px;border:1px solid #e8ede9;border-radius:12px;background:#fff}
+.capacity-title{display:flex;align-items:center;justify-content:space-between;padding-bottom:14px;border-bottom:1px solid #edf1ed}
+.capacity-title h2{margin:0;color:#405047;font:700 15px Manrope,sans-serif}
+.calendar-arrows{display:flex;gap:5px}.calendar-arrows button{width:27px;height:27px;border:1px solid #e8ede9;border-radius:7px;background:#fff;color:#67776c}
+.capacity-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;padding-top:14px}
+.capacity-day{min-height:111px;display:flex;flex-direction:column;align-items:center;padding:9px 4px;border:1px solid #edf1ed;border-radius:8px;background:#fbfcfa}
+.capacity-day.today{border-color:#9fc4ac;background:#f0f7f1}
+.capacity-day>small{color:#9aa39d;font-size:8px}.capacity-day>b{margin-top:7px;color:#4d5d52;font:700 14px Manrope,sans-serif}
+.capacity-day em{margin-top:8px;color:#8d9990;font-size:7px;font-style:normal;white-space:nowrap}
+.capacity-bar{width:100%;height:5px;overflow:hidden;margin-top:12px;border-radius:5px;background:#e4eee6}
+.capacity-bar i{display:block;width:var(--used);height:100%;border-radius:5px;background:#62987a}
+.capacity-legend{display:flex;gap:14px;margin-top:15px;color:#89958d;font-size:8px}.capacity-legend span{display:flex;align-items:center;gap:5px}.capacity-legend i{width:7px;height:7px;border-radius:2px}.legend-used{background:#62987a}.legend-free{background:#d8e8dc}
+.capacity-edit .form-section-title{margin-bottom:12px}.capacity-edit .field-label{margin-top:12px}.capacity-edit>input,.capacity-edit textarea{width:100%;padding:9px;border:1px solid #e3e9e4;border-radius:7px;outline:none;background:#fff;color:#445249;font-size:9px}.capacity-edit>input{height:35px}.capacity-edit textarea{resize:vertical}.capacity-edit .input-with-suffix{margin-top:0}.capacity-edit .button{width:100%;margin-top:14px}.field-label small{color:#a1aaa3;font-weight:400}.field-hint{margin:9px 0 0;color:#9aa39c;font-size:8px;line-height:1.5}
+.municipality-banner{position:relative;min-height:190px;overflow:hidden;display:flex;align-items:center;padding:28px 32px;border-radius:15px;background:linear-gradient(110deg,#e8eee8 0%,#e8eee8 62%,#d8e4d9 100%)}
+.municipality-banner .eyebrow{color:#587966}.municipality-banner h1{margin:0;color:#33483a;font:700 23px/1.28 Manrope,sans-serif;letter-spacing:-.5px}.municipality-banner p:not(.eyebrow){margin:9px 0 0;color:#7e8a80;font-size:9px}
+.municipality-seal{position:absolute;right:54px;top:50%;width:100px;height:100px;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid #b9cbbb;border-radius:50%;color:#5e8068;opacity:.78}
+.municipality-seal:before{position:absolute;inset:7px;border:1px solid #bdcdbd;border-radius:50%;content:''}.municipality-seal>span{font-size:23px}.municipality-seal small{margin-top:3px;text-align:center;font-size:6px;line-height:1.45;letter-spacing:.6px}
+.municipality-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:13px}
+.municipality-kpis>div{position:relative;min-height:106px;padding:13px;border:1px solid #e9eeea;border-radius:10px;background:#fff}
+.kpi-icon{width:27px;height:27px;display:grid;place-items:center;margin-bottom:9px;border-radius:8px;font-size:13px}.kpi-icon.green{background:#e8f2eb;color:#4f8968}.kpi-icon.blue{background:#eaf1f6;color:#6486a0}.kpi-icon.orange{background:#fbf0e4;color:#b58452}.kpi-icon.purple{background:#f0edf6;color:#887aa6}
+.municipality-kpis small,.municipality-kpis b,.municipality-kpis em{display:block}.municipality-kpis small{color:#87928a;font-size:8px}.municipality-kpis b{margin-top:4px;color:#35483c;font:700 18px Manrope,sans-serif}.municipality-kpis b i{color:#99a49c;font-size:10px;font-style:normal;font-weight:500}.municipality-kpis em{margin-top:4px;color:#a0aaa2;font-size:7px;font-style:normal}
+.municipality-content-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:12px;margin-top:17px}
+.municipality-panel{padding:15px;border:1px solid #e8ede9;border-radius:11px;background:#fff}
+.panel-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.panel-title h2{margin:0;color:#405046;font:700 13px Manrope,sans-serif}.panel-title .eyebrow{margin-bottom:5px;font-size:8px}.sample-chip{padding:5px 7px;border-radius:10px;background:#f3f5ef;color:#8a927e;font-size:7px}
+.evacuation-preview-row{display:flex;align-items:center;gap:9px;padding:10px 0;border-top:1px solid #eff2ef}.evacuation-icon{width:29px;height:29px;flex:0 0 29px;display:grid;place-items:center;border-radius:8px;background:#eff4ee;color:#568267;font-size:14px}.evacuation-icon.waiting{background:#f8f2e6;color:#a0824a}.evacuation-icon.planned{background:#edf3f8;color:#718da7}
+.evacuation-preview-row>div{min-width:0;flex:1}.evacuation-preview-row b,.evacuation-preview-row small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.evacuation-preview-row b{color:#526156;font-size:8px}.evacuation-preview-row small{margin-top:4px;color:#9ba49d;font-size:7px}
+.district-bars{display:grid;gap:12px;margin-top:15px}.district-bars>div{display:grid;grid-template-columns:1fr auto;gap:5px;color:#738077;font-size:8px}.district-bars b{color:#53665a;font-size:8px}.district-bars i{grid-column:1/-1;height:5px;overflow:hidden;border-radius:5px;background:#edf1ed}.district-bars em{display:block;height:100%;border-radius:5px;background:#81a88a}
+.district-link{display:block;margin-top:14px}.municipality-filterbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}.municipality-filterbar .ops-filter-row{margin:0;padding:0;border:0}.municipality-filterbar select{height:31px;padding:0 10px;border:1px solid #e6ebe7;border-radius:7px;background:#fff;color:#6c7a70;font-size:8px}.municipality-filterbar>.text-button{white-space:nowrap}
+.municipality-table{overflow:hidden;border:1px solid #e8ede9;border-radius:11px;background:#fff}.municipality-table-head,.municipality-table-row{display:grid;grid-template-columns:minmax(120px,1.2fr) 65px minmax(78px,.8fr) minmax(90px,.9fr) minmax(100px,1fr) 25px;align-items:center;gap:9px;padding:11px 12px}.municipality-table-head{background:#fafbf9;border-bottom:1px solid #edf1ed;color:#929c95;font-size:8px}.municipality-table-row{min-height:57px;border-bottom:1px solid #eff2ef;color:#6e7b72;font-size:8px}.municipality-table-row:last-child{border:0}.municipality-household{display:flex;align-items:center;gap:7px;min-width:0}.municipality-household>span{width:27px;height:27px;flex:0 0 27px;display:grid;place-items:center;border-radius:50%;background:#eee8df;color:#7f6c55;font-size:7px;font-weight:700}.municipality-household>b{min-width:0;overflow:hidden;color:#4b5a50;text-overflow:ellipsis;white-space:nowrap;font-size:8px}.municipality-household small{display:block;margin-top:4px;color:#9aa39c;font-size:7px;font-weight:400}.table-muted{color:#7f8b82}.deadline-text{color:#65776b;font-size:8px}.municipality-table .job-status{font-size:7px;padding:5px 6px}
+.area-layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:13px}.area-map{position:relative;min-height:470px;overflow:hidden;border:1px solid #dfe8df;border-radius:12px;background:#e8efe6}.area-map-top{position:absolute;z-index:2;top:12px;left:12px;right:12px;display:flex;align-items:center;justify-content:space-between}.area-map-top>span,.area-map-top button{padding:7px 9px;border:1px solid #e2e9e2;border-radius:7px;background:#ffffffec;color:#607267;font-size:8px}.area-map-top>span i{display:inline-block;width:6px;height:6px;margin-right:5px;border-radius:50%;background:#73a77d}.area-map-top button{width:27px;height:27px;padding:0;font-size:14px}.area-water{position:absolute;right:-25%;bottom:-40%;width:95%;height:75%;transform:rotate(-21deg);border-radius:50%;background:#d5e7e8}.area-grid-lines{position:absolute;inset:0;opacity:.55;background-image:linear-gradient(23deg,transparent 47%,#c1d0c2 48%,#c1d0c2 49%,transparent 50%),linear-gradient(112deg,transparent 47%,#c1d0c2 48%,#c1d0c2 49%,transparent 50%);background-size:72px 63px,92px 79px}
+.area-neighborhood{position:absolute;z-index:1;display:grid;gap:3px;padding:10px 12px;border:1px solid #fff;border-radius:9px;background:#fffef0e8;box-shadow:0 4px 12px #38574216}.area-neighborhood b{color:#4c6552;font-size:9px}.area-neighborhood span{color:#879285;font-size:7px}.area-neighborhood:before{position:absolute;top:-6px;left:12px;width:9px;height:9px;border:2px solid #fff;border-radius:50%;background:#d5915f;content:''}.n1{top:27%;left:55%}.n2{top:57%;left:66%}.n3{top:59%;left:26%}.n4{top:37%;left:34%}.area-legend{position:absolute;z-index:2;left:12px;bottom:31px;display:flex;gap:10px;padding:8px 10px;border:1px solid #e3eae3;border-radius:7px;background:#ffffffed;color:#69776d;font-size:7px}.area-legend span{display:flex;align-items:center;gap:4px}.area-legend i{width:6px;height:6px;border-radius:50%}.legend-home{background:#438a69}.legend-evac{background:#d5915f}.area-disclaimer{position:absolute;z-index:2;right:10px;bottom:8px;margin:0;color:#89968c;font-size:7px}.area-side-panel{padding:16px;border:1px solid #e8ede9;border-radius:11px;background:#fff}.area-side-panel h2{margin:0;color:#3f5045;font:700 14px Manrope,sans-serif}.area-total{display:flex;align-items:baseline;gap:7px;margin:14px 0;padding:11px 0;border-top:1px solid #edf1ed;border-bottom:1px solid #edf1ed;color:#8a958d;font-size:8px}.area-total b{color:#3c614a;font:700 22px Manrope,sans-serif}.area-note{margin-top:16px;padding:9px;border-radius:7px;background:#f4f6f2;color:#88938a;font-size:8px;line-height:1.55}
+
+@media(max-width:1100px){
+  .municipality-kpis{grid-template-columns:repeat(2,1fr)}
+  .municipality-content-grid{grid-template-columns:1fr}
+  .capacity-layout{grid-template-columns:1fr 235px}
+  .area-layout{grid-template-columns:minmax(0,1fr) 215px}
+}
+
+@media(max-width:760px){
+  .carrier-welcome{min-height:245px;padding:23px 19px;align-items:flex-start}
+  .carrier-welcome h1{font-size:20px}
+  .carrier-welcome>div>p:not(.eyebrow){max-width:240px;font-size:9px}
+  .carrier-art{right:-33px;top:auto;bottom:-10px;width:70%;height:125px;opacity:.86}
+  .carrier-van{right:59px;bottom:27px;transform:scale(.77);transform-origin:bottom right}
+  .carrier-job{grid-template-columns:1fr auto;gap:8px;padding:12px}
+  .carrier-job-date{grid-column:1/-1;padding-bottom:8px;border-bottom:1px solid #eff2ef}
+  .carrier-job-details{grid-column:1;grid-row:2}
+  .carrier-job-actions{grid-column:2;grid-row:2}
+  .capacity-layout{grid-template-columns:1fr}
+  .capacity-edit{order:-1}
+  .capacity-calendar{padding:12px}
+  .capacity-days{gap:3px}
+  .capacity-day{min-height:93px;padding:7px 2px}
+  .capacity-day em{font-size:6px}
+  .capacity-legend{font-size:7px}
+  .municipality-banner{min-height:175px;padding:22px 18px}
+  .municipality-banner h1{font-size:19px}
+  .municipality-banner p:not(.eyebrow){max-width:220px;font-size:8px;line-height:1.5}
+  .municipality-seal{right:14px;width:70px;height:70px;opacity:.55}
+  .municipality-seal>span{font-size:17px}.municipality-seal small{font-size:5px}
+  .municipality-kpis{gap:7px}.municipality-kpis>div{min-height:98px;padding:10px}.municipality-kpis b{font-size:16px}.municipality-kpis small{font-size:7px}
+  .municipality-panel{padding:12px}
+  .municipality-filterbar{align-items:flex-start;flex-wrap:wrap}
+  .municipality-filterbar .ops-filter-row{width:100%;overflow:auto}
+  .municipality-filterbar select{flex:1}
+  .municipality-table-head{display:none}
+  .municipality-table{overflow:visible;border:0;background:transparent}
+  .municipality-table-row{grid-template-columns:1fr auto;gap:8px;padding:11px;margin-bottom:8px;border:1px solid #e8ede9;border-radius:9px;background:#fff}
+  .municipality-household{grid-column:1;grid-row:1}
+  .municipality-table-row>.table-muted:nth-of-type(1){grid-column:1;grid-row:2;padding-left:34px}
+  .municipality-table-row>.table-muted:nth-of-type(2){display:none}
+  .municipality-table-row>.deadline-text{grid-column:1;grid-row:3;padding-left:34px}
+  .municipality-table-row>.job-status{grid-column:2;grid-row:1;justify-self:end}
+  .municipality-table-row>.row-action{grid-column:2;grid-row:3;justify-self:end}
+  .area-layout{grid-template-columns:1fr}
+  .area-map{min-height:360px}
+  .area-side-panel{order:-1}
+}
