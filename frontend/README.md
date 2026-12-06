@@ -1,31 +1,27 @@
-# GeçiciYuvam ön yüz prototipi
+# GeçiciYuva demo arayüzü
 
-Hane, konut sahibi, nakliye firması ve belediye akışlarının ilk React/Vite taslağıdır. Sol üstteki demo rol seçicisinden dört görünüm arasında geçilebilir. Hane tarafında genel bakış, profil formu, konut öneri listesi/haritası, detay ve taşınma adımları; konut sahibi tarafında ilan özeti, ilan listesi/formu ve başvurular; nakliye tarafında kapasite takvimi ve iş planı; belediye tarafında tahliye özeti, kayıt takvimi ve şematik mahalle görünümü bulunur.
+React ve Vite arayüzü hane halkı, konut sahibi, nakliye firması ve belediye ekranlarını sunar. Önce [FastAPI backend'ini başlatın](../backend/README.md), ardından bu dizinde:
 
-## Geliştirme ortamında çalıştırma
-
-Node.js ve npm kurulduktan sonra:
-
-```powershell
-cd frontend
-npm install
+```sh
+npm ci
 npm run dev
 ```
 
-## Mevcut durum
+Vite varsayılan olarak [localhost:5173](http://localhost:5173) adresinde çalışır. Ön yüz varsayılan olarak aynı origin üzerindeki `/api/v1` yolunu kullanır. Vite geliştirme ve önizlemede API isteklerini `127.0.0.1:8000` adresine iletir. Farklı bir API adresi için Vite'ı başlatmadan önce `VITE_API_URL` ayarlayın. Ön yüz farklı bir origin üzerinde çalışıyorsa backend'deki `CORS_ORIGINS` ortam değişkenine bu adresi ekleyin. Üretim derlemesi için `npm run build` çalıştırın.
 
-- Arayüz durumu tarayıcı belleğinde tutulur; sayfa yenilenince demo değişiklikleri sıfırlanır.
-- Konut, profil ve tarih bilgileri kurgusaldır.
-- Harita OpenStreetMap kutucuklarını kullanır; konut koordinatları örnek amaçlıdır.
-- Ulaşım süreleri temsili gösterilir; gerçek rota veya toplu taşıma hesabı yapılmaz.
-- Nakliye kapasitesi ve belediye tahliye kayıtları yalnızca arayüz demosudur; gerçek atama, dışa aktarma veya belediye entegrasyonu yapılmaz.
-- API bağlantısı henüz eklenmemiştir.
+## Sayfa adresleri
 
-## Sonraki entegrasyon noktaları
+Tarayıcının geri ve ileri düğmeleri sayfalar ve demo rolleri arasında çalışır. Sayfalar doğrudan açılabilir ve yenilenebilir. Rol başlangıçları `/hane`, `/konut-sahibi`, `/nakliye` ve `/belediye` adreslerindedir. Konut detayları ile ilan ve tahliye düzenleme sayfalarının da kendi adresleri vardır.
 
-- `GET /households/{id}` ve `PUT /households/{id}`: hane profili
-- `GET /housing/recommendations?household_id={id}`: konut önerileri
-- `POST /matches/{id}/decision`: kabul/ret kararı
-- `GET /households/{id}/move-status`: taşınma zaman çizelgesi
+Derlenmiş ön yüzü statik bir sunucuda yayınlarken ön yüz sayfa adreslerinin `index.html` dosyasına yönlendirilmesini sağlayın. Vite geliştirme ve önizleme sunucuları bu davranışı sağlar.
 
-Bu uç noktalar arkadaşınla API sözleşmesini kararlaştırmak için başlangıç önerisidir; kesinleştirilmiş backend gereksinimi değildir.
+## Uçtan uca demo
+
+Demo hesaplarının ilk parolası repo kökündeki `.env` dosyasındaki `DEMO_PASSWORD` değeridir. Sol alttaki **Çıkış yap** düğmesine basıp çıkışı onaylayarak diğer hesaplara geçebilirsiniz. Giriş ekranındaki **Hane hesabı oluştur** bağlantısı yeni bir hane hesabı açar.
+
+1. `hane` hesabında **Konut önerileri** bölümünü açın. Kozyatağı'ndaki **Aydınlık 2+1 daire** için **Öneriyi kabul et** düğmesini kullanın.
+2. `konut` hesabına giriş yapın. **Hane başvuruları** bölümünde Ayşe Demir'in talebini kabul edin.
+3. `nakliye` hesabında **İş planım** bölümünü açın. Mavi Nakliyat'a atanan işi kabul edin ve tamamlayın.
+4. `hane` hesabındaki **Taşınma sürecim** ve `belediye` hesabındaki **Tahliye takvimi** aynı tamamlanma durumunu gösterir. Zil simgesi, hesabınıza gelen bildirimleri açar ve gördüğünüz bildirimleri okundu olarak işaretler. Bildirim silme işlemi onay ister.
+
+Harita örnek koordinatlar ve OpenStreetMap kutucukları kullanır. Süreler kurgusaldır. Profil, ilan, tahliye, kapasite, karar ve iş durumları backend veritabanında saklanır.

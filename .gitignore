@@ -3,3 +3,6 @@ frontend/dist/
 .env
 .env.*
 !.env.example
+__pycache__/
+backend/.venv/
+backend/*.sqlite3*
